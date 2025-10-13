@@ -88,7 +88,7 @@ chmod 777 shared_file.txt
 chmod 640 config.conf
 ```
 
-For a quick and easy way to calculate chmod permissions, you can use our [interactive chmod calculator](https://chmod-calculator-linux.vercel.app/) which provides instant conversion between numeric and symbolic notation.
+For a quick and easy way to calculate chmod permissions, you can use our [interactive chmod calculator](https://wantlinux.net/) which provides instant conversion between numeric and symbolic notation.
 
 ## Symbolic Notation
 
@@ -432,6 +432,6 @@ Key takeaways:
 - Be extremely cautious with recursive operations and 777 permissions
 - Regularly audit file permissions for security vulnerabilities
 
-For a visual and interactive way to calculate chmod permissions, try our [chmod calculator tool](https://chmod-calculator-linux.vercel.app/) which provides instant conversion between numeric and symbolic notation, along with detailed explanations and common presets.
+For a visual and interactive way to calculate chmod permissions, try our [chmod calculator tool](https://wantlinux.net/) which provides instant conversion between numeric and symbolic notation, along with detailed explanations and common presets.
 
 Mastering chmod is a fundamental step in becoming proficient with Linux system administration. With practice and careful consideration of security implications, you'll be able to confidently manage file permissions across your systems.
